@@ -20,6 +20,10 @@ This software is an add-on package for Mathematica(c) by Wolfram, Inc. that perf
 
 Phylogenetics for Mathematica is documented in [the PDF user guide](https://github.com/pdpolly/Phylogenetics-for-Mathematica/blob/main/Guide%20to%20PollyPhylogenetics%206.5.pdf) that is located in the repository.
 
+## What features does Phylogenetics for Mathematica have?
+
+The package has functions for importing trees in Newick format; drawing trees; converting trees to tables with entries for each node that describe its ancestral node, the length of its subtending branch, and whether it is a tip or internal node; re-rooting trees; mapping continuous traits onto trees; estimating evolutionary rates and ancestor reconstructions for continuous traits; calculating phylogenetic statistics like Blomberg's Kappa, Pagel's lambda, and phylogenetic community statistics; performing phylogenetic least squares regression (PGLS) and calculating phylogenetic independent contrasts (PIC); simulating continuous traits on tress; and fitting evolutionary statistical models to time series such as found in stratigraphic succession in the paleontological record.
+
 ## How do I cite Phylogenetics for Mathematica?
 
 Polly, P.D.  2019.  Phylogenetics for Mathematica. Version 6.5. https://github.com/pdpolly/Phylogenetics-for-Mathematica
