@@ -27,7 +27,3 @@ The package has functions for importing trees in Newick format; drawing trees; c
 ## How do I cite Phylogenetics for Mathematica?
 
 Polly, P.D.  2019.  Phylogenetics for Mathematica. Version 6.5. https://github.com/pdpolly/Phylogenetics-for-Mathematica
-
-## The package includes a function for Phylogenetic Principal Components Analysis.  Should I use it?
-
-No. Not normally. Phylogenetic PCA (pPCA) does not do what most people think it does, namely it does not remove phylogenetic correlation from a PCA plot (in fact, it is mathematically impossible to remove phylogenetic correlation from a PCA). That said, there may be instances when a phylogenetic PCA is desirable, and this function will do it. But proceed carefully. You can find out more about what phylogenetic PCA does and does not do in [the paper we wrote about it](https://pollylab.indiana.edu/doc/papers/Polly%20et%20al.,%202013,%20Phylogenetic%20PCA.pdf) or, in a more succinct form, in [Liam Revell's original paper](https://onlinelibrary.wiley.com/doi/10.1111/j.1558-5646.2009.00804.x).
